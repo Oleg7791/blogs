@@ -7,6 +7,11 @@
     <p>Дата публикации {{ post.publish }}</p>
     <p class="author">Автор: {{ post.author|capfirst }}</p>
     <div class="body"> {{ post.body }}</div>
+    <p>
+        <a href="{% url 'blogik:post_share' post.id %}">
+            Поделиться публикацией
+        </a>
+    </p>
 {% endblock %}
 
 {% block sidebar %}

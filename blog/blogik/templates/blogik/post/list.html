@@ -4,6 +4,7 @@
 
 {% block content %}
     <h1 class="underline" align="center">Мой блог</h1>
+    <hr>
     {% for post in posts %}
         <h2>
             <a href="{{ post.get_absolute_url }}">
@@ -15,7 +16,7 @@
         </p>
         {{ post.body}}
     {% endfor %}
-    {% include 'pagination.html' with page=posts %}
+    {% include 'pagination.html' with page=page_obj %}
 {% endblock %}
 {% block sidebar %}
     <p>Название всех постов:</p>
